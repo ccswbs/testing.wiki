@@ -7,6 +7,7 @@
     - Replace `"admin"` under `username` with the username for the site you are testing
     - Replace `"password"` under `password` with the password for the site you are testing
     - **_Note:_** Your credentials and URL should be in quotes
+    - **_Note:_** You must add `http://` or 'https://` in the baseURL or TestCafe will not work 
 
 # Running a Test
 1. Type the command `testcafe <browser> <testfile>` while in the project directory
