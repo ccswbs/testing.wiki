@@ -9,9 +9,3 @@
     - **_Note:_** Your credentials and URL should be in quotes
     - **_Note:_** You must add `http://` or 'https://` in the baseURL or TestCafe will not work 
 
-# Running a Test
-1. Type the command `testcafe <browser> <testfile>` while in the project directory
-    - Replace `<browser>` with the name of the browser being used
-    - Replace `<testfile>` with the name of the test file you would like to execute
-    - The browser argument can take multiple browsers as a comma separated list with no spaces ex: `chrome,firefox,opera`
-    - Wildcard matching is permitted, running `*.test.js` would run all the tests
