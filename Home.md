@@ -1,4 +1,4 @@
-# Installing
-https://github.com/ccswbs/testing/wiki/Installing-TestCafe
-# Test Basics
-https://github.com/ccswbs/testing/wiki/Creating-a-Test-Basics
+- **[Installing](https://github.com/ccswbs/testing/wiki/Installing-TestCafe)**
+- **[Configuring environment.js](https://github.com/ccswbs/testing/wiki/environment.js)**
+- **[Test Creating Basics](https://github.com/ccswbs/testing/wiki/Creating-a-Test-Basics)**
+- **[TestCafe API](http://devexpress.github.io/testcafe/documentation/test-api/)**
