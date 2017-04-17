@@ -1,7 +1,7 @@
 # Installation Instructions
 1. Install node.js on your machine
 2. Clone the repo
-3. Run 'npm install' and 'npm install --dev' in the project directory
+3. Run `npm install` and `npm install --only=dev` in the project directory
 4. Create an 'environment.js' file using 'environment.example.js' as a guide
     - Replace `"http://127.0.0.1/test"` under `baseURL` with the URL you will be testing
     - Replace `"admin"` under `username` with the username for the site you are testing
