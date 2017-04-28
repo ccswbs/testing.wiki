@@ -42,7 +42,15 @@ var node_data = {
 | link.url        | string | false    | " "            |       |
 | tags            | string | false    | " "            | Comma-separated list of tags. |
 
-**Example:**
+**Minimal Example:**
+```javascript
+{
+    type:"event",
+    title:"Event Title"
+}
+```
+
+**Full Example:**
 ```javascript
 {
 	type:"event",
