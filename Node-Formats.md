@@ -3,7 +3,7 @@
 
 ## Page
 ```javascript
-{
+var node_data = {
     type:"page",
     title:"Page Title",
     tid:"21|_none",
@@ -13,5 +13,5 @@
         format:"full_html|filtered_html|plain_text"
     },
     tags:"some, tags, with, commas"
-}
+};
 ```
