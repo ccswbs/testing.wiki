@@ -21,7 +21,7 @@ There will also be a few subdirectories:
 | node_modules  | Essentially the node.js equivalent of Drupal's contrib modules.                                                        |
 | test_cases    | Contains Gherkin feature-files outlining tests cases for various features. Subdirectory structure mirrors 'e2e_tests'. |
 
-There are currently two local modules for the test suite:
+There are currently three local modules for the test suite:
 
 | Module     | Description                                                                                                                                          |
 |------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
