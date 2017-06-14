@@ -4,6 +4,7 @@ To create a test you will need:
 1. A test file named `<feature>.test.js` replace `<feature>` with the feature you are testing
     - If a test file already exists for the feature, you can simply add tests within that file
     - This file must be saved in the `e2e_tests` sub-directory
+    - If there is an associated test case (which every test should have), the this test file should mirror the name and location of its feature file. That is, the feature file `test_cases/profiles/pp6.feature` would produce `e2e_tests/profiles/pp6.test.js` as a test file
 2. A selectors file named `<page name>.js` replace `<page name>` with the name of the page the file is for
     - Ex: if the path is `/node/add/faq` the name of the file would be `faq.js` and it would be stored in `/pages/node/add/`
     - You will need one of these files for every page you intend to interact with during the test
