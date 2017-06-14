@@ -1,2 +1,1 @@
-# Ava
-- To run all the unit tests written in ava, run the command `npm test`
+Ava is a unit testing framework that is used for the individual local modules in the test suite. Tests are run using `npm test` within the module's folder.
