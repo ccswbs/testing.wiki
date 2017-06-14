@@ -27,6 +27,7 @@ There are currently two local modules for the test suite:
 |------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
 | ug-util    | A general utility module that mostly contains dummy content generation methods and convenience formatters.                                           |
 | ug-actions | Provides common actions taken against the test site's RESTful API such as logging in, creating/deleting nodes, and creating/deleting taxonomy terms. |
+| ug-page    | Contains selector files used for targeting page elements in tests |
 
 # Creating New Local Modules
 A local module has a very simple structure which only requires a few steps to set up. Developing the module should follow test driven development practices:
