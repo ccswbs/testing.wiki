@@ -12,6 +12,14 @@ Most of the time, this file will not need to be edited manually. The fields shou
 
 **ava:** This is an example of a configuration object. It will vary based on which module is being configured, but likely won't change much once initially set.
 
+## index.js
+This file may contain any JavaScript but only variables and functions within the `module.exports` object will be visible when the module is imported. Essentially, evertything is private by default and referencing it from `module.exports` makes it public.
+
+There isn't really anything particularly UoG-specific. The above is just a quick overview, refer to the [node.js documentation]() for more information on module development.
+
+## [module_name].ava.js
+This file contains multiple ava tests for the module it belongs to. When developing for the test suite, [test driven development] practices should be employed, and this is where the tests will be stored.
+
 # Creating New Local Modules
 A local module has a very simple structure which only requires a few steps to set up. Developing the module should follow test driven development practices:
 1. Create a new subdirectory in the local_modules directory, setting its name to that of the module.
