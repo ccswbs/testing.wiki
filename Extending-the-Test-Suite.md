@@ -1,5 +1,5 @@
 # Introduction
-This section of the wiki pertains to any changes made outside of test tiles. This includes local modules, npm packages, scripts, etc. If you are only writing tests, you shouldn't need this section.
+This section of the wiki pertains to any changes made outside of test files. This includes local modules, npm packages, scripts, etc. If you are only writing tests, you shouldn't need this section.
 
 # Project Directory Overview
 The project root directory should contain only metadata files, which consist of:
