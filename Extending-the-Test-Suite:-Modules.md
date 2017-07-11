@@ -46,7 +46,7 @@ There are several steps involved in modifying the code for existing modules:
 There are currently three custom UG modules that were added using the above processes. More may be added as needed.
 
 ### UG Utils
-Utils are helper functions that pertain strictly to the test suite and never interact with the site being tested. This module includes functions to generate data, perform conversions, or supply enums. The key difference from UG Actions is that utils are strictly internal and are almost always pure functions.
+Utils are helper functions that pertain strictly to the test suite and never interact with the site being tested. This module includes functions to generate data, perform conversions, or supply `enum`s. The key difference from UG Actions is that utils are strictly internal and are almost always pure functions.
 
 ### UG Actions
 Unlike utils, actions are helper methods that directly interact with the site being tested. These actions may consist of calling TestCafe methods or making use of the REST API. This module will often be used to create shared method for common tasks and avoid repeating code.
@@ -57,7 +57,7 @@ Pages are used to define web pages on the test site and make controls easier to 
 # Adding NPM Modules
 Any NodeJS module may be installed using the `npm install --save [module_name]` command. This command downloads the module files to a subdirectory within the `node_modules` directory and, if using the `--save` flag, also automatically updates the dependency list in `package.json`. As the `node_modules` directory is included in the `.gitignore` file, modules must be redownloaded using the `npm install` command which functions similarly to `drush make ...` with `package.json` as its source list of modules.
 
-Module files may be present in the `node_modules` directory, but won't be visible to NodeJS unless they are listed in the `package.json` file. Deleting a module's subdirectory from the `node_modules` directory will effectively remove the module, but note that it will be redownloaded the next time the `npm install` command is run. Therefore, the `npm remove --save [module_name]` is the proper way to remove a module as it will also remove its reference from `package.json`
+Module files may be present in the `node_modules` directory, but won't be visible to NodeJS unless they are listed in the `package.json` file. Deleting a module's subdirectory from the `node_modules` directory will effectively remove the module, but note that it will be redownloaded the next time the `npm install` command is run. Therefore, the `npm remove --save [module_name]` command is the proper way to remove a module as it will also remove its reference from `package.json`
 
 NodeJS does not distinguish between enabled vs. disabled modules, just whether the module files are present. Even when NodeJS is aware of a module, issues in removing a module will only arise when the module is included in the project directly using the `require` method, or indirectly as a dependency of another module. This situation is another reason the `npm remove` command is useful; it properly tracks dependencies to minimize these errors.
 
