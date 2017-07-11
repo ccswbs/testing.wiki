@@ -29,7 +29,7 @@ A local module has a very simple structure which only requires a few steps to se
 3. Write test cases for the module first, outlining them with empty, named tests. These will fail at first because they are making no assertions yet.
 4. Use test-driven development to develop the module
     - If Ava is globally installed, the --watch flag may be used
-5. Run `npm install --save local_modules/[module_name]` to install the module (which just copies the module from local_modules to node_modules and adds a record of it in the package.json file, which is the important part.
+5. Run `npm install --save local_modules/[module_name]` to install the module (which just copies the module from local_modules to node_modules) and adds a record of it in the package.json file, which is the important part.
 7. Don't forget to commit all files including those in the local_modules directory.
 
 
